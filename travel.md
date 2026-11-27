@@ -41,14 +41,6 @@ title: Travel
           </div>
           <span class="travel-tag">Upcoming</span>
         </article>
-        <article class="travel-card upcoming">
-          <div class="travel-date">Nov 20</div>
-          <div class="travel-card-body">
-            <h4><a href="https://sites.google.com/view/hu-snusymposuimonmath/home?authuser=0">The 19th HU-SNU Joint Symposium on Mathematics</a></h4>
-            <p>Seoul National University, Seoul, Korea</p>
-          </div>
-          <span class="travel-tag">Upcoming</span>
-        </article>
       </div>
     </div>
   </section>
@@ -63,6 +55,13 @@ title: Travel
     <div class="travel-year-block">
       <h3>2026</h3>
       <div class="travel-card-list">
+        <article class="travel-card">
+          <div class="travel-date">Nov 20</div>
+          <div class="travel-card-body">
+            <h4><a href="https://sites.google.com/view/hu-snusymposuimonmath/home?authuser=0">The 19th HU-SNU Joint Symposium on Mathematics</a></h4>
+            <p>Seoul National University, Seoul, Korea</p>
+          </div>
+        </article>
         <article class="travel-card">
           <div class="travel-date">Oct 29 - 31</div>
           <div class="travel-card-body">
