@@ -135,7 +135,6 @@ title: Research
             </a>
             <p class="talk-meta">Seoul National University, Seoul, Korea.</p>
           </div>
-          <span class="talk-badge">Scheduled</span>
         </article>
         <article class="talk-item">
           <time class="talk-date" datetime="2026-10-29">Oct. 29, 2026</time>
