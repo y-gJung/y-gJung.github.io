@@ -18,7 +18,6 @@ title: Travel
     <div class="travel-section-header">
       <div>
         <p class="travel-kicker">Upcoming</p>
-        <h2>Upcoming events</h2>
       </div>
       <p class="travel-note">Entries do not necessarily indicate confirmed attendance.</p>
     </div>
@@ -33,14 +32,6 @@ title: Travel
           </div>
           <span class="travel-tag">Upcoming</span>
         </article>
-        <article class="travel-card upcoming">
-          <div class="travel-date">Nov 30 - Dec 1</div>
-          <div class="travel-card-body">
-            <h4><a href="https://symposia.kias.re.kr/2026-Seoul-Tokyo">2026 Seoul-Tokyo Conference in Mathematics</a></h4>
-            <p>KIAS, Seoul, Korea</p>
-          </div>
-          <span class="travel-tag">Upcoming</span>
-        </article>
       </div>
     </div>
   </section>
@@ -49,12 +40,18 @@ title: Travel
     <div class="travel-section-header">
       <div>
         <p class="travel-kicker">Attended</p>
-        <h2>Conferences attended</h2>
       </div>
     </div>
     <div class="travel-year-block">
       <h3>2026</h3>
       <div class="travel-card-list">
+        <article class="travel-card">
+          <div class="travel-date">Nov 30 - Dec 1</div>
+          <div class="travel-card-body">
+            <h4><a href="https://symposia.kias.re.kr/2026-Seoul-Tokyo">2026 Seoul-Tokyo Conference in Mathematics</a></h4>
+            <p>KIAS, Seoul, Korea</p>
+          </div>
+        </article>
         <article class="travel-card">
           <div class="travel-date">Nov 20</div>
           <div class="travel-card-body">
