@@ -8,8 +8,6 @@ title: Information
     <p class="eyebrow">Information</p>
     <h1>Yeong-Gwang Jung</h1>
     <p class="lead">
-      Ph.D. student in the Department of Mathematical Sciences at Seoul National University,
-      advised by <a href="https://sites.google.com/view/sungsoobyun">Sung-Soo Byun</a>.
     </p>
   </header>
 
