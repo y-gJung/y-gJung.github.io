@@ -12,7 +12,7 @@ title: Home
       <p class="eyebrow">Welcome</p>
       <h1>Yeong-Gwang Jung</h1>
       <p class="lead">
-        I am a Ph.D. student in the Department of Mathematical Sciences at Seoul National University,
+        I'm a Ph.D. student in the Department of Mathematical Sciences at Seoul National University,
         advised by <a href="https://sites.google.com/view/sungsoobyun">Sung-Soo Byun</a>.
         I am also a student member of the
         <a href="https://sites.google.com/view/snuprob/home?authuser=0">SNU Probability Group</a>.
