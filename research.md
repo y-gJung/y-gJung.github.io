@@ -9,8 +9,6 @@ title: Research
     <p class="research-kicker">Research</p>
     <h1>Research</h1>
     <p class="research-subtitle">
-      My research interests lie at the intersection of random matrix theory,
-      orthogonal polynomials, quantum information theory, and free probability.
     </p>
     <div class="research-tags" aria-label="Research interests">
       <span class="research-tag">Random Matrix Theory</span>
